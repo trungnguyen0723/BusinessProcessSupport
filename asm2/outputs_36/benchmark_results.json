@@ -1,0 +1,224 @@
+{
+  "dataset": {
+    "raw_rows": 1017209,
+    "cleaned_rows": 844338,
+    "train_rows": 804056,
+    "val_rows": 40282,
+    "n_stores": 1115,
+    "n_features": 42
+  },
+  "lgbm_baseline": {
+    "train_time_s": 1.28,
+    "RMSPE (%)": 13.62,
+    "RMSE (EUR)": 992.9,
+    "MAE (EUR)": 674.32,
+    "MAPE (%)": 9.96,
+    "R2": 0.8943
+  },
+  "lgbm_tuned": {
+    "train_time_s": 18.33,
+    "best_iter": 1155,
+    "model_size_mb": 16.82,
+    "RMSPE (%)": 11.12,
+    "RMSE (EUR)": 801.91,
+    "MAE (EUR)": 536.44,
+    "MAPE (%)": 7.95,
+    "R2": 0.9311
+  },
+  "quantile_lgbm": {
+    "train_time_s": 28.09,
+    "empirical_coverage_pct": 83.17
+  },
+  "prophet_avg_fit_s": 0.142,
+  "prophet_est_1115_s": 158.4,
+  "store_benchmark": [
+    {
+      "Store": "Store #2",
+      "StoreType": "a",
+      "Model": "Baseline Prophet (3.5, Median Fut)",
+      "RMSPE (%)": 21.95,
+      "RMSE (EUR)": 1436.12,
+      "MAE (EUR)": 1018.32,
+      "MAPE (%)": 18.18,
+      "R2": 0.1234
+    },
+    {
+      "Store": "Store #2",
+      "StoreType": "a",
+      "Model": "Prophet (+Actual Future Promo)",
+      "RMSPE (%)": 14.55,
+      "RMSE (EUR)": 819.6,
+      "MAE (EUR)": 566.89,
+      "MAPE (%)": 11.47,
+      "R2": 0.7145
+    },
+    {
+      "Store": "Store #2",
+      "StoreType": "a",
+      "Model": "Tuned Global LightGBM (3.6)",
+      "RMSPE (%)": 10.26,
+      "RMSE (EUR)": 513.69,
+      "MAE (EUR)": 355.13,
+      "MAPE (%)": 7.37,
+      "R2": 0.8878
+    },
+    {
+      "Store": "Store #85",
+      "StoreType": "b",
+      "Model": "Baseline Prophet (3.5, Median Fut)",
+      "RMSPE (%)": 26.0,
+      "RMSE (EUR)": 1509.64,
+      "MAE (EUR)": 1250.64,
+      "MAPE (%)": 20.16,
+      "R2": 0.5481
+    },
+    {
+      "Store": "Store #85",
+      "StoreType": "b",
+      "Model": "Prophet (+Actual Future Promo)",
+      "RMSPE (%)": 9.59,
+      "RMSE (EUR)": 644.32,
+      "MAE (EUR)": 470.61,
+      "MAPE (%)": 6.83,
+      "R2": 0.9177
+    },
+    {
+      "Store": "Store #85",
+      "StoreType": "b",
+      "Model": "Tuned Global LightGBM (3.6)",
+      "RMSPE (%)": 7.92,
+      "RMSE (EUR)": 639.84,
+      "MAE (EUR)": 488.96,
+      "MAPE (%)": 6.4,
+      "R2": 0.9188
+    },
+    {
+      "Store": "Store #1",
+      "StoreType": "c",
+      "Model": "Baseline Prophet (3.5, Median Fut)",
+      "RMSPE (%)": 19.06,
+      "RMSE (EUR)": 970.88,
+      "MAE (EUR)": 740.88,
+      "MAPE (%)": 15.36,
+      "R2": -0.7742
+    },
+    {
+      "Store": "Store #1",
+      "StoreType": "c",
+      "Model": "Prophet (+Actual Future Promo)",
+      "RMSPE (%)": 8.74,
+      "RMSE (EUR)": 389.37,
+      "MAE (EUR)": 313.64,
+      "MAPE (%)": 7.07,
+      "R2": 0.7146
+    },
+    {
+      "Store": "Store #1",
+      "StoreType": "c",
+      "Model": "Tuned Global LightGBM (3.6)",
+      "RMSPE (%)": 7.61,
+      "RMSE (EUR)": 341.15,
+      "MAE (EUR)": 279.54,
+      "MAPE (%)": 6.3,
+      "R2": 0.7809
+    },
+    {
+      "Store": "Store #13",
+      "StoreType": "d",
+      "Model": "Baseline Prophet (3.5, Median Fut)",
+      "RMSPE (%)": 34.81,
+      "RMSE (EUR)": 2386.3,
+      "MAE (EUR)": 1781.75,
+      "MAPE (%)": 29.46,
+      "R2": -0.5148
+    },
+    {
+      "Store": "Store #13",
+      "StoreType": "d",
+      "Model": "Prophet (+Actual Future Promo)",
+      "RMSPE (%)": 21.14,
+      "RMSE (EUR)": 1138.48,
+      "MAE (EUR)": 764.08,
+      "MAPE (%)": 15.21,
+      "R2": 0.6552
+    },
+    {
+      "Store": "Store #13",
+      "StoreType": "d",
+      "Model": "Tuned Global LightGBM (3.6)",
+      "RMSPE (%)": 18.49,
+      "RMSE (EUR)": 1196.27,
+      "MAE (EUR)": 728.95,
+      "MAPE (%)": 13.38,
+      "R2": 0.6193
+    }
+  ],
+  "mean_4store": [
+    {
+      "Model": "Baseline Prophet (3.5, Median Fut)",
+      "RMSPE (%)": 25.46,
+      "RMSE (EUR)": 1575.74,
+      "MAE (EUR)": 1197.9,
+      "MAPE (%)": 20.79,
+      "R2": -0.15
+    },
+    {
+      "Model": "Prophet (+Actual Future Promo)",
+      "RMSPE (%)": 13.5,
+      "RMSE (EUR)": 747.94,
+      "MAE (EUR)": 528.81,
+      "MAPE (%)": 10.14,
+      "R2": 0.75
+    },
+    {
+      "Model": "Tuned Global LightGBM (3.6)",
+      "RMSPE (%)": 11.07,
+      "RMSE (EUR)": 672.74,
+      "MAE (EUR)": 463.14,
+      "MAPE (%)": 8.36,
+      "R2": 0.8
+    }
+  ],
+  "top10_features": [
+    {
+      "Feature": "Store_MeanSales",
+      "Gain_Pct": 46.33
+    },
+    {
+      "Feature": "Promo",
+      "Gain_Pct": 14.01
+    },
+    {
+      "Feature": "Store",
+      "Gain_Pct": 9.75
+    },
+    {
+      "Feature": "Store_MedianSales",
+      "Gain_Pct": 8.26
+    },
+    {
+      "Feature": "DayOfWeek",
+      "Gain_Pct": 2.96
+    },
+    {
+      "Feature": "DayOfYear",
+      "Gain_Pct": 2.73
+    },
+    {
+      "Feature": "Closed_PrevDay",
+      "Gain_Pct": 2.13
+    },
+    {
+      "Feature": "Day",
+      "Gain_Pct": 1.81
+    },
+    {
+      "Feature": "Store_MeanCustomers",
+      "Gain_Pct": 1.7
+    },
+    {
+      "Feature": "Promo_NextDay",
+      "Gain_Pct": 1.4
+    }
+  ]
+}
